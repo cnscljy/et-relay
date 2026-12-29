@@ -9,6 +9,8 @@ RUN curl -sSL https://github.com/cloudflare/cloudflared/releases/latest/download
     -o /usr/local/bin/cloudflared \
     && chmod +x /usr/local/bin/cloudflared
 
+EXPOSE 11011
+
 COPY start.sh /start.sh
 RUN chmod +x /start.sh
 
