@@ -1,7 +1,7 @@
 FROM ghcr.io/easytier/easytier:latest AS et
 FROM alpine:3.20
 
-RUN apk add --no-cache ca-certificates tini
+RUN apk add --no-cache curl ca-certificates tini
 
 COPY --from=et /usr/local/bin/easytier-core /usr/local/bin/easytier-core
 
